@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">BusWatch avatar</title>
+  <rect id="tile" x="0" y="0" width="256" height="256" rx="56" fill="#E8500F"/>
+  <g transform="translate(15.74 8.30) scale(0.86713)">
+<g id="symbol" fill="#FFFFFF">
+    <rect x="44" y="36" width="40" height="184" rx="20"/>
+    <path fill-rule="evenodd" d="M 142 88 A 66 66 0 1 1 142 220 A 66 66 0 1 1 142 88 Z M 142 118 A 36 36 0 1 0 142 190 A 36 36 0 1 0 142 118 Z"/>
+    <path d="M 201.82 181.89 L 214.93 230.85 L 162.4 216.77 Z"/>
+    <circle id="pupil" cx="142" cy="154" r="16" fill="#15212D"/>
+  </g>
+  </g>
+</svg>
