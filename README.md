@@ -5,8 +5,6 @@
   <img src="logo/buswatch-logo.svg" alt="BusWatch logo" width="360">
 </picture>
 
-# BusWatch
-
 **A Telegram bot that watches bus seat availability between Phnom Penh and Siem Reap and messages you when seats drop to 7 or fewer.**
 
 [![CI](https://github.com/MiraLabKH/buswatch/actions/workflows/ci.yml/badge.svg)](https://github.com/MiraLabKH/buswatch/actions/workflows/ci.yml)
